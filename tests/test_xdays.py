@@ -25,10 +25,6 @@ class TestXDays:
         end_date = df.dt.max()
         start_date = end_date - pd.Timedelta(days=days)
         df_subset = df[(df.dt.between(start_date, end_date))]
-        print(df_subset.head())
-
-        print("start date: ", start_date)
-        print("end date: ", end_date)
-        # df = df.filter()
+        df_subset = df_subset[df_subset.]
 
         assert False
